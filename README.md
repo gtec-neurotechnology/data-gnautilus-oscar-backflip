@@ -12,6 +12,8 @@ If the player above does not load, open or download the video directly: [OSCAR_L
 
 The video and the EEG are approximately time-aligned.
 
+A **long version of the video** is available on [YouTube](https://www.youtube.com/watch?v=WrpmC_45MSk). It compares the original data (raw, filtered) with the OSCAR LIVE data under other experimental conditions: eyes closed, eye blinks, jumps, push-ups, handstand and steps.
+
 ## Recording setup
 
 | | |
