@@ -6,7 +6,7 @@ OSCAR is an artifact removal algorithm for EEG developed by g.tec medical engine
 
 ## Video
 
-<video src="OSCAR_LIVE_Backflip.mp4" controls muted width="720"></video>
+https://github.com/user-attachments/assets/5347bb8c-c7a6-42cc-bcdc-96f4b0df2c5f
 
 If the player above does not load, open or download the video directly: [OSCAR_LIVE_Backflip.mp4](OSCAR_LIVE_Backflip.mp4).
 
