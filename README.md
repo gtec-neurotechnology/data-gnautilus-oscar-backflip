@@ -1,14 +1,16 @@
-# OSCAR LIVE – Backflip EEG Dataset
+# g.Nautilus Backflip EEG Dataset (OSCAR LIVE)
 
-A short segment of 16-channel EEG recorded while a subject performed a **backflip**, after online artifact removal with **OSCAR LIVE**. The repository contains the EEG segment as a MATLAB file and a video of the recording.
+A short segment of 16-channel EEG recorded with the wireless **g.Nautilus PRO** and **g.SAHARA hybrid EEG electrodes** while a subject performed a **backflip**, after online artifact removal with **OSCAR LIVE**. The repository contains the EEG segment as a MATLAB file and a video of the recording.
 
-OSCAR is an artifact removal algorithm for EEG developed by g.tec medical engineering GmbH. **OSCAR LIVE** is its real-time version. A backflip is an extreme test case for it: the head moves violently, the muscles are strongly active, and the electrodes and cables move. The EEG in this repository is the **output of OSCAR LIVE**, not the raw amplifier signal.
+The recording shows that high-quality EEG can be acquired with a wireless g.Nautilus system and hybrid electrodes even during extreme whole-body movement. A backflip is a demanding test case: the head moves violently, the muscles are strongly active, and the electrodes move. All hardware (g.Nautilus PRO, g.SAHARA hybrid electrodes) and software (g.HIsys, OSCAR LIVE) used for this recording are from g.tec medical engineering GmbH.
+
+OSCAR is an artifact removal algorithm for EEG developed by g.tec medical engineering GmbH. **OSCAR LIVE** is its real-time version and was applied online during the recording. The EEG in this repository is the **output of OSCAR LIVE**, not the raw amplifier signal.
 
 ## Video
 
 https://github.com/user-attachments/assets/5347bb8c-c7a6-42cc-bcdc-96f4b0df2c5f
 
-If the player above does not load, open or download the video directly: [OSCAR_LIVE_Backflip.mp4](OSCAR_LIVE_Backflip.mp4).
+If the player above does not load, open or download the video directly: [gNautilus_OSCAR-LIVE_Backflip.mp4](gNautilus_OSCAR-LIVE_Backflip.mp4).
 
 The video and the EEG are approximately time-aligned.
 
@@ -18,13 +20,13 @@ A **long version of the video** is available on [YouTube](https://www.youtube.co
 
 | | |
 |---|---|
-| **Amplifier** | [g.Nautilus PRO](https://www.gtec.at/product/gnautilus-pro-flexible-wireless-clinical-eeg-system/) (wireless EEG system) |
-| **Electrodes** | [g.SAHARA hybrid EEG electrodes](https://www.gtec.at/product/gsahara-hybrid-eeg-electrodes/) |
+| **Amplifier** | [g.Nautilus PRO](https://www.gtec.at/product/gnautilus-pro-flexible-wireless-clinical-eeg-system/) (wireless EEG system, worn on the head) |
+| **Electrodes** | [g.SAHARA hybrid EEG electrodes](https://www.gtec.at/product/gsahara-hybrid-eeg-electrodes/), 16 channels |
 | **Recording software** | [g.HIsys](https://www.gtec.at/product/ghisys-biosignal-acquisition-analysis/) |
 | **Artifact removal** | OSCAR LIVE (g.tec medical engineering GmbH), applied online |
 | **Channels / rate** | 16 EEG channels, 250 Hz |
 
-All hardware and software are from g.tec medical engineering GmbH.
+All hardware and software are from g.tec medical engineering GmbH. The electrode positions are listed under [Data format](#data-format).
 
 ## Events (markers)
 
@@ -39,8 +41,8 @@ All hardware and software are from g.tec medical engineering GmbH.
 
 ```
 .
-├── OSCAR_LIVE_Backflip.mat   # EEG segment (OSCAR LIVE output) and markers
-├── OSCAR_LIVE_Backflip.mp4   # video of the backflip
+├── gNautilus_OSCAR-LIVE_Backflip.mat   # EEG segment (OSCAR LIVE output) and markers
+├── gNautilus_OSCAR-LIVE_Backflip.mp4   # video of the backflip
 ├── LICENSE
 └── README.md
 ```
